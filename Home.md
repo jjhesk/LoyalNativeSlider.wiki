@@ -1,4 +1,5 @@
 Welcome to the LoyalNativeSlider wiki!
+For more similar setup please refer to this [link](https://github.com/daimajia/AndroidImageSlider/wiki)
 
 
 
