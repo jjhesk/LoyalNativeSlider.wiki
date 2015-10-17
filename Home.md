@@ -3,6 +3,8 @@ Welcome to the LoyalNativeSlider wiki!
 Big Screen Slider [Sample Code](https://github.com/jjhesk/LoyalNativeSlider/blob/master/AppDemo/src/main/java/com/hkm/sliderdemo/BigScreenDemo.java)
 For more similar setup please refer to this [link](https://github.com/daimajia/AndroidImageSlider/wiki)
 
+The current support attributes - [explore](https://github.com/jjhesk/LoyalNativeSlider/blob/master/library/src/main/res/values/attrs.xml)
+
 
 
 #List of trasnformers
