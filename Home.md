@@ -6,6 +6,27 @@ For more similar setup please refer to this [link](https://github.com/daimajia/A
 The current support attributes - [explore](https://github.com/jjhesk/LoyalNativeSlider/blob/master/library/src/main/res/values/attrs.xml)
 
 
+###v1.3.2
+- [x] Save image function by long click on the thumb
+- [x] Enhanced number view
+- [x] Allow direct image resizing
+- [x] When there is only one image, it will not able to scroll.
+- [x] Allow left and right button flip on the functionality
+
+###v0.2.9
+- [x] fixed id reflection issue
+
+###v0.2.8
+- [x] fixed bugs
+- [x] enhanced extenable number indicator
+- [x] allow different position for the indicator presentations
+- [x] extensive custom buttons for <back> and <previous>
+- [x] more options for smart presention including the constance for the item limit
+
+###v0.2.5
+- [x] mutislidable viewpager list
+- [x] infinity viewpager slider
+- [x] added buttons for both sides
 
 #List of trasnformers
 
