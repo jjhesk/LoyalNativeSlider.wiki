@@ -1,10 +1,13 @@
 Welcome to the LoyalNativeSlider wiki!
 
-Big Screen Slider [Sample Code](https://github.com/jjhesk/LoyalNativeSlider/tree/master/weblnslider/src/main/java/com/hkm/loyalns)
-For more similar setup please refer to this [link](https://github.com/daimajia/AndroidImageSlider/wiki)
+If you have any problems in terms of implementations please refer to this folder for the [Sample Code](https://github.com/jjhesk/LoyalNativeSlider/tree/master/weblnslider/src/main/java/com/hkm/loyalns)
 
-The current support attributes - [explore](https://github.com/jjhesk/LoyalNativeSlider/blob/master/library/src/main/res/values/attrs.xml)
+To learn more fundamental setups for how it works please refer to this [link](https://github.com/daimajia/AndroidImageSlider/wiki).
 
+The current support attributes for xml setups - [explore](https://github.com/jjhesk/LoyalNativeSlider/blob/master/library/src/main/res/values/attrs.xml)
+
+###v1.8.2
+- [x] adding dynamic slide height
 
 ###v1.3.2
 - [x] Save image function by long click on the thumb
